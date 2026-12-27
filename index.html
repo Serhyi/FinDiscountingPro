@@ -732,7 +732,7 @@ tbody tr:hover{background:var(--accent-s);}
   td{white-space:nowrap;}
 }
 
-/* ── Версія 3.0: блоки параметрів ── */
+/* ── Версія 2.0: блоки параметрів ── */
 .v3-ta{width:100%;background:#fff;border:1px solid var(--border-input);border-radius:var(--r-sm);color:var(--text);
   font-family:var(--mono);font-size:13px;padding:9px 12px;margin-bottom:13px;resize:vertical;}
 .v3-ta:focus{outline:2px solid var(--p600);outline-offset:1px;}
@@ -867,7 +867,7 @@ export default {
   </div>
   <div class="guide-content">
 
-<h2 id="g-about">FinDiscounting Pro 3.0 — керівництво користувача</h2>
+<h2 id="g-about">FinDiscounting Pro 2.0 — керівництво користувача</h2>
 <p><strong>FinDiscounting Pro</strong> розраховує первісну оцінку й подальший облік фінансових інструментів, оренди та забезпечень за <strong>НП(С)БО</strong> і <strong>МСФЗ</strong>. Для кожного розрахунку програма будує графік, таблицю амортизації, бухгалтерські проведення і пояснення з посиланнями на норми.</p>
 <div class="guide-warn"><strong>Важливо.</strong> Програма — інструмент підтримки професійного судження. Вхідні дані (ринкові ставки, імовірності дефолту, курси, справедлива вартість) визначає користувач; результати потребують перевірки й адаптації до облікової політики підприємства.</div>
 
@@ -1761,7 +1761,7 @@ export default {
 </svg></div>
       <div class="about-text">
         <div class="about-title"><span style="font-weight:800">FinDiscounting</span><span style="font-weight:300;color:var(--p600)"> Pro</span></div>
-        <div class="about-sub">Версія 3.0 · Позики, векселі, облігації, розстрочка, оренда, кредити 5-7-9%, гарантії, забезпечення, похідні та пайові інструменти · НП(С)БО і МСФЗ</div>
+        <div class="about-sub">Версія 2.0 · Позики, векселі, облігації, розстрочка, оренда, кредити 5-7-9%, гарантії, забезпечення, похідні та пайові інструменти · НП(С)БО і МСФЗ</div>
         <div class="about-meta">
           <div class="about-row">
             <span class="about-label">Автор</span>
@@ -1807,7 +1807,7 @@ export default {
 // ─────────────────────────────────────────────────────────────────────────
 // VERSION
 // ─────────────────────────────────────────────────────────────────────────
-const APP_VERSION = '3.0';
+const APP_VERSION = '2.0';
 document.addEventListener('DOMContentLoaded', () => {
   const el = document.getElementById('appVersion');
   if (el) el.textContent = APP_VERSION;
@@ -5286,7 +5286,7 @@ function applyOvdpData(d) {
 // ═══ V3-BEGIN ═══
 
 // ═══════════════════════════════════════════════════════════════════════════
-// FinDiscounting Pro 3.0 — ядро амортизованої собівартості та нові інструменти
+// FinDiscounting Pro 2.0 — ядро амортизованої собівартості та нові інструменти
 // ═══════════════════════════════════════════════════════════════════════════
 const V3 = {};
 V3.r2 = v => Math.round(v * 100) / 100;
